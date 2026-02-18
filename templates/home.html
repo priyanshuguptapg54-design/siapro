@@ -1,0 +1,76 @@
+<html>
+<head>
+    <title>Review Classify Kara Lo App</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #eef2ff, #f8fbff);
+            font-family: Cambria, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #2c3e50;
+            margin-top: 40px;
+            letter-spacing: 1px;
+        }
+
+        form {
+            background: #ffffff;
+            width: 60%;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        input[type="file"] {
+            font-size: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #d0d7ff;
+            background-color: #f9faff;
+            cursor: pointer;
+        }
+
+        input[type="submit"] {
+            margin-top: 20px;
+            background: #6c7cff;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 22px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background: #4f5be0;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(79, 91, 224, 0.3);
+        }
+
+        h2 {
+            font-size: 32px;
+            color: #1b5e20;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Review Classifier App</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br><br>
+        <input type="submit" value="Upload & Classify">
+    </form>
+
+    <h2>{{ msg }}</h2>
+</body>
+</html>
